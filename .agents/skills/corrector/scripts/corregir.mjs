@@ -4,6 +4,7 @@
 //   node .agents/skills/corrector/scripts/corregir.mjs <ejercicio> [fichero]
 //
 // <ejercicio> es el número del ejercicio o "final". Qué es [fichero] depende de cada ejercicio.
+// "entrega" prepara el texto de la práctica final: corregir.mjs entrega [<id1>,<id2>] [<skill>]
 //
 // Necesita la clave del curso en DEVEXPERT_API_KEY. Opcionales: DEVEXPERT_BASE_URL y DEVEXPERT_MODEL.
 // Sale con 0 si el veredicto es accept y con 1 si es revise.
@@ -11,6 +12,7 @@ import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { llamarModelo } from "./modelo.mjs";
 import { esElPrincipal } from "./plataforma.mjs";
+import { argumentosDeEntrega, prepararEntrega } from "./entregar.mjs";
 
 export const EJERCICIOS = {
   0: "./ejercicios/0.mjs",
@@ -34,6 +36,17 @@ export async function corregir(ejercicio, { raiz = process.cwd(), fichero, model
 
 async function main() {
   const [ejercicio, fichero] = process.argv.slice(2);
+  if (ejercicio === "entrega") {
+    try {
+      const entrega = await prepararEntrega({ raiz: process.cwd(), ...argumentosDeEntrega(process.argv.slice(3)), corregir });
+      console.log(entrega.texto);
+      process.exitCode = entrega.ok ? 0 : 1;
+    } catch (e) {
+      console.error(`No he podido preparar la entrega: ${e.message}`);
+      process.exitCode = 2;
+    }
+    return;
+  }
   if (!ejercicio) {
     console.error("Uso: corregir.mjs <ejercicio> [fichero]");
     process.exit(2);

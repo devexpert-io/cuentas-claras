@@ -3,6 +3,7 @@
 // Rúbrica: que la descripción diga qué hace y cuándo usarla y que las instrucciones sean concretas. Después, con
 // solo los nombres y las descripciones de todas las skills del repo, otro modelo decide cuál cargaría para
 // tres peticiones de ejemplo, como hace el agente. Tiene que acertar en las tres.
+import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { basename, dirname, join, relative, resolve } from "node:path";
@@ -12,6 +13,15 @@ import { conBarras } from "../plataforma.mjs";
 const CARPETAS = [".agents/skills", ".claude/skills", ".opencode/skills"];
 // Las skills que trae el curso. La del alumno es cualquier otra.
 const DEL_CURSO = new Set(["build-brief", "harness-starter", "feature-spec", "feature-validator", "corrector"]);
+// Huella de descripcion-pr, la skill de ejemplo que trae inicio-ejercicio-final: la descripción y las instrucciones
+// sin mayúsculas ni espacios repetidos. Si coincide cualquiera de las dos, la skill no es del alumno.
+const EJEMPLO = { descripcion: "eda5ba9076704f4a", instrucciones: "1bf0d1b5dc88d109" };
+const huella = (texto) =>
+  createHash("sha256").update(String(texto ?? "").replace(/\s+/g, " ").trim().toLowerCase()).digest("hex").slice(0, 16);
+
+/** ¿Es la skill de ejemplo del curso, sin cambios en la descripción o en las instrucciones? */
+export const esLaDeEjemplo = (skill) =>
+  huella(skill.datos?.description) === EJEMPLO.descripcion || huella(skill.cuerpo) === EJEMPLO.instrucciones;
 
 /** Frontmatter sencillo: claves de una línea, con o sin comillas, y bloques "|" o ">". */
 export function frontmatter(md) {
@@ -86,6 +96,12 @@ function comprobacionesFijas(skill) {
   else fijas.push({ ok: true, t: `Tiene descripción (${descripcion.length} caracteres)` });
   const palabras = skill.cuerpo.split(/\s+/).filter(Boolean).length;
   fijas.push(palabras >= 20 ? { ok: true, t: `Tiene instrucciones (${palabras} palabras)` } : { ok: false, t: "Casi no tiene instrucciones debajo del frontmatter" });
+  if (esLaDeEjemplo(skill)) {
+    fijas.push({
+      ok: false,
+      t: "Es la skill de ejemplo que trae inicio-ejercicio-final (descripcion-pr). El ejercicio es crear una tuya para algo que repites: créala (o reescribe esta) y vuelve a pasar el corrector con su nombre",
+    });
+  }
   return fijas;
 }
 

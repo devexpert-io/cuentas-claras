@@ -46,13 +46,19 @@ Sin tests del curso, el corrector mira el estado, las specs, las validaciones y 
 
 Cuando el corrector acepte las dos features, entrega la práctica final en la academia. Hazla sobre tu propio proyecto si tienes uno, con las dos features que le has pasado al corrector. Si no, sobre `cuentas-claras`, con `ver-saldos` y `liquidar`.
 
-Pega en la entrega:
+1. Si puedes, sube tu trabajo a un repo tuyo en GitHub, público o privado invitando a `antoniolg`. Con el enlace lo revisamos sobre tu código.
+2. Haz commit (y push, si tienes repo) y prepara la entrega con el corrector:
 
-1. Qué proyecto es y, si puedes compartirlo, el enlace al repo.
-2. La salida completa del corrector del ejercicio final: `node .agents/skills/corrector/scripts/corregir.mjs final <id1>,<id2>` en tu proyecto o `node .agents/skills/corrector/scripts/corregir.mjs final` en `cuentas-claras`.
-3. La salida completa del corrector del ejercicio 8 con la skill que creaste: `node .agents/skills/corrector/scripts/corregir.mjs 8 <nombre-de-tu-skill>`.
-4. Si no puedes compartir el repo, tu `AGENTS.md` y, de la spec de una de las dos features, el objetivo y los escenarios de aceptación (`Goal` y `Acceptance Scenarios`). Si no cabe todo, deja menos escenarios y di cuántos has quitado.
+   ```bash
+   # en cuentas-claras
+   node .agents/skills/corrector/scripts/corregir.mjs entrega
+   # en tu proyecto
+   node .agents/skills/corrector/scripts/corregir.mjs entrega <id1>,<id2> <nombre-de-tu-skill>
+   ```
 
-La entrega admite hasta 12.000 caracteres de texto.
+   Pasa el corrector del ejercicio final y el del 8 y, si los dos dan accept, te da el texto de la entrega con tu repo y tu commit. Si no tienes repo propio, añade tu `AGENTS.md` y el objetivo y los escenarios de una spec, recortados para que quepan en los 12.000 caracteres de la academia.
+3. Pega en la entrega todo lo que hay entre las dos líneas de `=`. También lo tienes en `ejercicios/entregas/practica-final.md`.
+
+Si el corrector no reconoce `entrega`, actualízalo con `git fetch origin` y `git checkout origin/main -- .agents/skills/corrector`.
 
 La revisa el equipo de DevExpert. Si falta algo, te pide cambios. Cuando la aprueba, se emite el certificado.
