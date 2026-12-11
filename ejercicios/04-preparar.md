@@ -4,7 +4,7 @@ Vas a preparar `cuentas-claras` para trabajar por sesiones: con `build-brief` es
 
 ## Antes de empezar
 
-- Parte del estado del ejercicio: `git checkout inicio-ejercicio-4`. Ahí está la CLI vacía, con las skills del Harness Starter instaladas y sin ningún documento del proyecto.
+- Parte del estado del ejercicio en una rama propia: `git switch -c ejercicio-4 inicio-ejercicio-4`. Ahí el repo vuelve a estar con la CLI vacía, con las skills del Harness Starter instaladas y sin ningún documento del proyecto.
 - Pon la clave del curso en tu terminal: `export DEVEXPERT_API_KEY=...`. En Windows, usa Git Bash (lo explica el README).
 - Ten a mano `ejercicios/briefing.md`: es lo que pide el grupo, y con eso vas a contestar.
 
@@ -23,7 +23,7 @@ Vas a preparar `cuentas-claras` para trabajar por sesiones: con `build-brief` es
 
 El repo con los siete ficheros y el veredicto `accept` del corrector. Sin usar ningún modelo, comprueba que están `CONTEXT.md`, `docs/build-brief.md`, `docs/domain-model.md`, `AGENTS.md`, `PROGRESS.md`, `feature_list.json` e `init.sh` (ejecutable), que `AGENTS.md` tiene menos de 100 líneas, que `feature_list.json` cumple el esquema de `harness-starter`, con dependencias que existen y sin ciclos, y que `./init.sh` termina con código 0. Después, un modelo revisa que cada feature se pueda terminar y verificar en una sesión y que las reglas del briefing estén en el modelo de dominio.
 
-Tu lista no tiene que ser igual que la del curso. A partir del ejercicio 5 se parte de `inicio-ejercicio-5`, con la lista del curso y `crear-grupo` ya hecha.
+Tu lista no tiene que ser igual que la del curso. A partir del ejercicio 5 conviene crear tu rama de avance desde `inicio-ejercicio-5` (`git switch -c mi-avance inicio-ejercicio-5` y `git checkout origin/main -- ejercicios/ .agents/skills/corrector`), con la lista del curso y `crear-grupo` ya hecha, para que encajen los tests automáticos de los ejercicios 6 y final. Desde ahí ya puedes seguir en esa misma rama hasta el final del curso.
 
 ## Con tu propio proyecto
 

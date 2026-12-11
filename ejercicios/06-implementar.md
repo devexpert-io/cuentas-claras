@@ -4,7 +4,7 @@ Vas a darle a una sesión nueva la spec de `anotar-gasto` para que la implemente
 
 ## Antes de empezar
 
-- Parte del estado del ejercicio: `git checkout inicio-ejercicio-6`. Ahí está la spec de `anotar-gasto` ya aceptada por el corrector y nada de su código. Si vienes de tu ejercicio 5 con tu spec aceptada, puedes seguir con la tuya.
+- Si vienes del ejercicio 5 con tu spec aceptada, sigue en tu misma rama (si te falta este enunciado o el corrector del 6, tráelos con `git checkout origin/main -- ejercicios/ .agents/skills/corrector`). Si prefieres partir del rescate del curso (con la spec de `anotar-gasto` ya aceptada y nada de código), crea una rama desde la etiqueta: `git switch -c ejercicio-6 inicio-ejercicio-6`.
 - Pon la clave del curso en tu terminal: `export DEVEXPERT_API_KEY=...`. En Windows, usa Git Bash (lo explica el README).
 - Comprueba que la base está en verde: `./init.sh`.
 

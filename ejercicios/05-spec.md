@@ -4,7 +4,12 @@ Vas a escribir con la skill `feature-spec` la spec de `anotar-gasto`, la siguien
 
 ## Antes de empezar
 
-- Parte del estado del ejercicio: `git checkout inicio-ejercicio-5`. Si vienes de tu ejercicio 4, puedes seguir desde ahí.
+- Crea tu rama de avance para el resto del curso desde `inicio-ejercicio-5` y trae todos los enunciados y el corrector actualizado:
+  ```bash
+  git switch -c mi-avance inicio-ejercicio-5
+  git checkout origin/main -- ejercicios/ .agents/skills/corrector
+  ```
+  A partir de aquí puedes seguir en esta misma rama hasta el ejercicio final (las etiquetas siguientes sirven solo como rescate si te atascas). Si prefieres seguir desde tu ejercicio 4, también puedes hacerlo, aunque los tests automáticos de los ejercicios 6 y final asumen la base de `crear-grupo` de `inicio-ejercicio-5`.
 - Pon la clave del curso en tu terminal: `export DEVEXPERT_API_KEY=...`. El corrector la necesita aunque trabajes con otro agente. En Windows, usa Git Bash (lo explica el README).
 
 ## Pasos

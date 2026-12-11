@@ -4,7 +4,7 @@ Vas a configurar los permisos de tu agente para que no pueda tocar la carpeta `e
 
 ## Antes de empezar
 
-- Parte del estado del ejercicio: `git checkout inicio-ejercicio-5`.
+- Parte del estado del ejercicio en una rama propia: `git switch -c ejercicio-2 inicio-ejercicio-2` (parte de un repo con `crear-grupo` y documentación ya escritos; es un ejercicio independiente y su entrega es solo local, no hace falta unificarla con otros ejercicios ni subirla a la academia).
 - Pon la clave del curso en tu terminal: `export DEVEXPERT_API_KEY=...`. En Windows, usa Git Bash (lo explica el README).
 
 ## Pasos

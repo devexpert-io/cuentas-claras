@@ -4,7 +4,7 @@ Vas a hacer la misma tarea en una sesión nueva y en otra cargada, y a apuntar l
 
 ## Antes de empezar
 
-- Parte del estado del ejercicio: `git checkout inicio-ejercicio-5`.
+- Parte del estado del ejercicio en una rama propia: `git switch -c ejercicio-1 inicio-ejercicio-1` (parte de un repo con `crear-grupo` y documentación ya escritos para poder medir el contexto; es un ejercicio independiente y su entrega es solo local, no hace falta unificarla con otros ejercicios ni subirla a la academia).
 - Pon la clave del curso en tu terminal: `export DEVEXPERT_API_KEY=...`. La usan OpenCode y el corrector. En Windows, usa Git Bash (lo explica el README).
 - Usa OpenCode 2 (`opencode --version`). Si ya lo habías abierto antes de poner la clave, reinicia su servicio para que la vea: `opencode service restart`.
 - Las dos sesiones son preguntas: el agente no tiene que cambiar nada del repo.

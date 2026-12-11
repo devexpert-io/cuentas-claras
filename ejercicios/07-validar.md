@@ -4,7 +4,7 @@ Vas a validar `anotar-gasto` con la skill `feature-validator` en una sesión que
 
 ## Antes de empezar
 
-- Parte del estado del ejercicio: `git checkout inicio-ejercicio-7`. Ahí `anotar-gasto` está implementada y en `passing`, sin validar. Si vienes de tu ejercicio 6, sigue con tu implementación.
+- Si vienes del ejercicio 6 con tu implementación, sigue en tu misma rama (si te falta el corrector del 7, actualízalo con `git checkout origin/main -- ejercicios/ .agents/skills/corrector`). Si prefieres partir del rescate del curso (`anotar-gasto` implementada y en `passing`, sin validar), crea una rama desde la etiqueta: `git switch -c ejercicio-7 inicio-ejercicio-7`.
 - Pon la clave del curso en tu terminal: `export DEVEXPERT_API_KEY=...`. En Windows, usa Git Bash (lo explica el README).
 
 ## Pasos

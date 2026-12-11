@@ -4,7 +4,7 @@ Vas a hacer `ver-saldos` y `liquidar` de principio a fin con el arnés que has m
 
 ## Antes de empezar
 
-- Parte del estado del ejercicio: `git checkout inicio-ejercicio-final`. Ahí `anotar-gasto` ya está aceptada y tienes de ejemplo la skill `descripcion-pr` del ejercicio 8. Si vienes de tu ejercicio 8, sigue desde ahí.
+- Si vienes del ejercicio 8, sigue en tu misma rama (si te falta el corrector del final o `entrega`, actualízalo con `git checkout origin/main -- ejercicios/ .agents/skills/corrector`). Si prefieres partir del rescate del curso (con `anotar-gasto` aceptada y la skill de ejemplo `descripcion-pr`), crea una rama desde la etiqueta: `git switch -c ejercicio-final inicio-ejercicio-final`.
 - Pon la clave del curso en tu terminal: `export DEVEXPERT_API_KEY=...`. En Windows, usa Git Bash (lo explica el README).
 - Comprueba que la base está en verde: `./init.sh`.
 

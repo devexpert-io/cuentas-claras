@@ -4,7 +4,7 @@ Vas a crear una skill para algo que repites, por ejemplo preparar la descripció
 
 ## Antes de empezar
 
-- Parte del estado del ejercicio: `git checkout inicio-ejercicio-8`. Ahí `anotar-gasto` ya está aceptada. Si vienes de tu ejercicio 7, sigue desde ahí.
+- Si vienes del ejercicio 7, sigue en tu misma rama (si te falta el corrector del 8, actualízalo con `git checkout origin/main -- ejercicios/ .agents/skills/corrector`). Si prefieres partir del rescate del curso (con `anotar-gasto` ya aceptada), crea una rama desde la etiqueta: `git switch -c ejercicio-8 inicio-ejercicio-8`.
 - Pon la clave del curso en tu terminal: `export DEVEXPERT_API_KEY=...`. En Windows, usa Git Bash (lo explica el README).
 - Mira una skill del curso por dentro, por ejemplo `.agents/skills/feature-spec/SKILL.md`: el frontmatter con `name` y `description` y, debajo, las instrucciones.
 

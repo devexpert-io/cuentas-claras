@@ -4,7 +4,7 @@ Vas a conectar a tu agente un MCP con la documentación de las librerías y a us
 
 ## Antes de empezar
 
-- Parte del estado del ejercicio: `git checkout inicio-ejercicio-5`.
+- Parte del estado del ejercicio en una rama propia: `git switch -c ejercicio-3 inicio-ejercicio-3` (parte de un repo con `crear-grupo` y documentación ya escritos; es un ejercicio independiente y su entrega es solo local, no hace falta unificarla con otros ejercicios ni subirla a la academia).
 - Pon la clave del curso en tu terminal: `export DEVEXPERT_API_KEY=...`. En Windows, usa Git Bash (lo explica el README).
 - Vas a usar Context7 (`https://mcp.context7.com/mcp`), que no pide cuenta ni clave.
 
